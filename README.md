@@ -1,12 +1,12 @@
-# Hi there 👋, I'm Osama Elsadny
+# Hiiiiiiii, I'm Osama Elsadny
 
-**Backend Engineer | Competitive Programmer | Data Scienc Student**
+**Backend Engineer | Competitive Programmer | Data Science Student**
 
 I'm a software engineer and data science student at Alexandria University with a deep interest in backend infrastructure, high-performance systems-level programming, and parallel computing architectures. 
 
 ### 👨‍💻 About Me
 - 🎓 Studying **Data Science** at Alexandria University's Faculty of Computing and Data Sciences (Expected 2027).
-- 👨‍🏫 **Mentor:** Volunteering as a Competitive Programming Trainer for the Alexandria University ICPC Community.
+-  **Mentor:** Volunteering as a Competitive Programming Trainer for the Alexandria University ICPC Community.
 - ⚙️ **Current Focus:** Deep diving into Go, containerization, and Concurrent Programming.
 
 ---
@@ -19,6 +19,7 @@ I actively participate in algorithmic programming contests, utilizing an advance
 - **Handle:** [@Sa3dny](https://codeforces.com/profile/Sa3dny)
 - **Status/Rank:** Specialist (Ranked 368th in Egypt)
 - **Problems Solved:** 1,600+
+
 ---
 
 ### 🛠️ Tech Stack
@@ -35,14 +36,18 @@ I actively participate in algorithmic programming contests, utilizing an advance
 ### 📊 Coding & GitHub Stats
 
 <div align="center">
+  <a href="https://github.com/OsamaElsa3dny">
+    <img src="https://github-readme-stats.vercel.app/api?username=OsamaElsa3dny&show_icons=true&theme=radical&hide_border=true&v=1" alt="Osama's GitHub Stats" />
+  </a>
+  <a href="https://github.com/OsamaElsa3dny">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=OsamaElsa3dny&theme=radical&hide_border=true" alt="Osama's GitHub Streak" />
+  </a>
   
-[![Osama's GitHub Stats](https://github-readme-stats.vercel.app/api?username=OsamaElsa3dny&show_icons=true&theme=radical&hide_border=true)](https://github.com/OsamaElsa3dny)
-[![Osama's GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=OsamaElsa3dny&theme=radical&hide_border=true)](https://github.com/OsamaElsa3dny)
+  <br /><br />
 
-<br />
-
-[![Codeforces Stats for Sa3dny](https://codeforces-readme-stats.vercel.app/api/card?username=Sa3dny&theme=radical&hide_border=true)](https://codeforces.com/profile/Sa3dny)
-
+  <a href="https://codeforces.com/profile/Sa3dny">
+    <img src="https://codeforces-readme-stats.vercel.app/api/card?username=Sa3dny&theme=radical&hide_border=true" alt="Codeforces Stats for Sa3dny" />
+  </a>
 </div>
 ---
 
